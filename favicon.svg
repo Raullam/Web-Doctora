@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <circle cx="32" cy="32" r="32" fill="#4a90a4" />
+  <g>
+    <ellipse cx="32" cy="28" rx="14" ry="16" fill="#fff" />
+    <ellipse cx="32" cy="28" rx="10" ry="12" fill="#e6f3f7" />
+    <circle cx="32" cy="28" r="6" fill="#4a90a4" />
+    <rect x="28" y="40" width="8" height="12" rx="4" fill="#fff" />
+    <rect x="30" y="44" width="4" height="8" rx="2" fill="#4a90a4" />
+    <rect x="24" y="52" width="16" height="4" rx="2" fill="#fff" />
+    <rect x="30" y="24" width="4" height="8" rx="2" fill="#fff" />
+    <rect x="24" y="32" width="16" height="4" rx="2" fill="#fff" />
+    <rect x="30" y="36" width="4" height="4" rx="2" fill="#4a90a4" />
+  </g>
+  <g>
+    <rect x="40" y="10" width="8" height="8" rx="4" fill="#fff" />
+    <rect x="42" y="12" width="4" height="4" rx="2" fill="#4a90a4" />
+    <rect x="16" y="10" width="8" height="8" rx="4" fill="#fff" />
+    <rect x="18" y="12" width="4" height="4" rx="2" fill="#4a90a4" />
+  </g>
+</svg>
